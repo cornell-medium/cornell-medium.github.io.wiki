@@ -4,3 +4,10 @@ Sass stands for syntactically awesome stylesheets. Sass includes a host of featu
 Set up:
 -
 If you forked the Medium repository, you should have a file named _watch.command in your project directory. By default this script will find all files in the scss sub-directory and aggregate them into a single css file named styles.
+
+In order to get your _watch.command to work, you'll need to tell sass which directory you're working in. Open your watch command with a text editor and insert your directory like so:
+    1 #!/bin/bash
+    2 
+    3 cd user/your/working/directory/here #edit this line
+    4 sass --watch scss:css
+    5 echo -e ‘sass is now watching your scss files’;
