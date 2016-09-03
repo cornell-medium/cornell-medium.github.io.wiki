@@ -1,0 +1,1 @@
+Medium is a Cornell magazine run by students.
