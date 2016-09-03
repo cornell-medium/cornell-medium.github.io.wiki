@@ -1,1 +1,1 @@
-Medium is a Cornell magazine run by students.
+Medium is a design organization based at Cornell University and run by students.
